@@ -13,7 +13,7 @@ Nodes, a trigger, and a credential type that let [wag.run](https://github.com/wa
 On a self-hosted wag.run install, add the package to `WAG_CUSTOM_NODES` in `.env` and restart:
 
 ```bash
-WAG_CUSTOM_NODES="https://github.com/investbrainapp/investbrain-wag-nodes"
+WAG_CUSTOM_NODES="investbrainapp/investbrain-wag-nodes"
 ```
 
 ```bash
