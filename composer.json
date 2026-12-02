@@ -1,0 +1,26 @@
+{
+    "name": "investbrainapp/investbrain-wag-nodes",
+    "description": "Investbrain nodes for wag.run: portfolios, holdings, transactions, quotes, and backups.",
+    "type": "wag-node-package",
+    "license": "AGPL-3.0-only",
+    "keywords": [
+        "wag.run",
+        "investbrain",
+        "workflow"
+    ],
+    "require": {
+        "php": "^8.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "Investbrain\\WagNodes\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Investbrain\\WagNodes\\InvestbrainServiceProvider"
+            ]
+        }
+    }
+}
